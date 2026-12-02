@@ -1,0 +1,25 @@
+Image credits for bip-apps.github.io
+====================================
+
+img/illustration/  Photos used inside the "Illustration" drawings (HTML/CSS mock-ups, not screenshots).
+All are from the NASA Image and Video Library (https://images.nasa.gov). NASA material is generally
+not subject to copyright in the United States. Credit: NASA. NASA does not endorse this site or the apps.
+Each file was cropped and converted to WebP. Full details of each image: https://images.nasa.gov/details/<NASA id>
+
+file              NASA id                       title                                        date
+egret.webp        KSC-20190925-PH-GEB01_0013    Creative Photography - Wildlife - Birds      2019-09-25
+anhinga.webp      KSC-20190925-PH-GEB01_0009    Creative Photography - Wildlife - Birds      2019-09-25
+ospreys.webp      KSC-20220516-PH-JBS01_0003    Wildlife at KSC                              2022-05-16
+butterfly.webp    KSC-20160325-PH-SWW01_0029    Creative Photography - Wildlife              2016-03-25
+manatees.webp     KSC-2014-1692                 Manatees near the NASA Causeway Bridge       2014-03-11
+sunrise.webp      KSC-20180621-PH_KLS01_0091    Sunrise at NASA's Kennedy Space Center       2018-06-21
+aurora.webp       KSC-20251111-PH-JBS01_0013    Aurora Borealis at Kennedy Space Center      2025-11-11
+earthrise.webp    as17-152-23272                Apollo 17, Earthrise over Moon               1972-12-07
+
+img/shots/  Real screenshots of the public preview builds BipPlay 0.23.0-preview.2 and BipPic 0.11.0-preview.2
+(from the GitHub releases), taken on an Android emulator with no account, no home server and no personal data.
+Status bar and gesture bar cut off. The videos visible in them are NASA videos (Goddard Space Flight Center,
+public domain): "How Do Active Volcanoes Change Clouds: Volcanoes Degassing" and "How Do Active Volcanoes
+Change Clouds?". The app screens themselves are part of the Bip apps (GPL-3.0-or-later / AGPL-3.0-or-later).
+
+App icons (img/bipplay-*.png, img/bippic-*.png, img/bip-home.svg) belong to the Bip apps projects.

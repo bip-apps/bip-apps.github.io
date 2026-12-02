@@ -20,6 +20,12 @@ What it changes, in every .html file (nothing else is touched):
     <span data-ver="BipPlay:preview">...</span>  preview version ("0.23.0 preview 2")
     <span data-size="BipPlay:tv">64 MB</span>    file size
     <div data-preview="BipPlay">                 hidden when there is no preview newer than stable
+
+It also reads (never changes) the "Preview" labels on features that are only in a preview:
+    <span class="tag preview" data-preview-of="BipPic">   (several apps: "BipPic BipPlay")
+When an app has no preview newer than its stable release any more, those features have probably
+shipped (or been dropped): the script prints a reminder listing the pages to check by hand.
+Text that says which version the screenshots were taken from is plain text on purpose.
 """
 import json
 import re
@@ -110,6 +116,20 @@ def rewrite(html, links, texts, previews, errors, where):
     return html
 
 
+def stale_preview_labels(previews):
+    """Pages that still carry data-preview-of labels for an app that has no newer preview."""
+    stale = {}
+    for path in sorted(ROOT.rglob("*.html")):
+        html = path.read_text(encoding="utf-8")
+        for m in re.finditer(r'\bdata-preview-of="([^"]+)"', html):
+            for repo in m.group(1).split():
+                if not previews.get(repo, False):
+                    page = path.relative_to(ROOT).as_posix()
+                    stale.setdefault(repo, {}).setdefault(page, 0)
+                    stale[repo][page] += 1
+    return stale
+
+
 def head(url):
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "bip-site-link-check"})
     try:
@@ -144,6 +164,11 @@ def main():
             path.write_text(new, encoding="utf-8", newline="\n")
     if not changed:
         print("Already up to date.")
+    stale = stale_preview_labels(previews)
+    for repo, pages in sorted(stale.items()):
+        where = ", ".join(f"{page} ({n})" for page, n in sorted(pages.items()))
+        print(f"Reminder: {repo} has no preview newer than its stable release, "
+              f"but these pages still label features as Preview: {where}. Check them by hand.")
     if check:
         bad = 0
         for key, url in sorted(links.items()):

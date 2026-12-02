@@ -30,108 +30,147 @@
 </header>
 
 <main id="main">
-  <div class="wrap narrow">
-    <div class="app-head">
-      <img src="/img/bip-home.svg" width="96" height="96" alt="bip-home icon: a small house">
-      <div>
-        <h1>bip-home</h1>
-        <p>Your own home server for BipPlay and BipPic, in one step. Version <span data-ver="bip-home">0.4.0</span>.</p>
+  <section class="hero" aria-labelledby="app-title">
+    <div class="wrap narrow">
+      <div class="app-head">
+        <img src="/img/bip-home.svg" width="96" height="96" alt="bip-home icon: a small house">
+        <div>
+          <h1 id="app-title">bip-home</h1>
+          <p>Your own home server for BipPlay and BipPic, in one step. Version <span data-ver="bip-home">0.4.0</span>.</p>
+        </div>
+      </div>
+      <p class="lead space-top">A "home server" is a computer that stays on at home and keeps your family's photos, videos and settings.
+        Setting one up by hand takes an hour or two. bip-home does it for you: it asks four questions,
+        installs everything, and ends with a QR code to scan with your phone.</p>
+      <div class="note">
+        <p><strong>Early version.</strong> Setting up BipPlay is tested from start to finish. Setting up BipPic automates
+          every step of its guide, but hasn't yet been run from start to finish on a brand-new computer.
+          bip-home changes the computer it runs on: keep your own backups.</p>
       </div>
     </div>
+  </section>
 
-    <p class="lead">A "home server" is a computer that stays on at home and keeps your family's photos, videos and settings.
-      Setting one up by hand takes an hour or two. bip-home does it for you: it asks four questions,
-      installs everything, and ends with a QR code to scan with your phone.</p>
-
-    <div class="note">
-      <p><strong>Early version.</strong> Setting up BipPlay is tested from start to finish. Setting up BipPic automates
-        every step of its guide, but hasn't yet been run from start to finish on a brand-new computer.
-        bip-home changes the computer it runs on: keep your own backups.</p>
+  <section class="section alt" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-title">From a spare computer to a family server</h2>
+      </div>
+      <ol class="how">
+        <li>
+          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
+          <h3>Install</h3>
+          <p>Run one command on a computer that stays on, or prepare a Bip box. It installs what's missing.</p>
+        </li>
+        <li>
+          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18v2M18 14h2"/></svg></span>
+          <h3>Scan the QR code</h3>
+          <p>On your home Wi-Fi, scan the code with your phone and answer four questions, with big buttons.</p>
+        </li>
+        <li>
+          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg></span>
+          <h3>Invite the family</h3>
+          <p>"Invite someone" on the admin page makes an invite for each person to scan. Your data stays in your home.</p>
+        </li>
+      </ol>
     </div>
+  </section>
 
-    <h2>Two ways to start</h2>
-    <div class="cards">
-      <section class="card" aria-labelledby="way1">
-        <h3 id="way1">1. One command</h3>
-        <p>You have a computer that can stay on, with Ubuntu 22.04+ or Debian 12+ (an old PC, a laptop or a mini-PC).
-          Type this on it:</p>
-        <pre><code>curl -fsSL https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh | bash</code></pre>
-        <p>It installs what's missing, then shows a QR code. Scan it with your phone, on your home Wi-Fi,
-          and finish there with big buttons.</p>
-        <div class="actions">
-          <a class="btn secondary" href="https://github.com/bip-apps/bip-home#readme">Read the full guide</a>
-        </div>
-      </section>
-      <section class="card" aria-labelledby="way2">
-        <h3 id="way2">2. The Bip box, no commands</h3>
-        <p>Turn a small <strong>Raspberry Pi 5</strong> (or a mini-PC) into a Bip box. Prepare its memory card on your
-          computer, copy two small files onto it, plug it into your internet router, and finish in your browser
-          at <code>http://bip.local:8090</code>.</p>
-        <p>The guide has a shopping list and every step.</p>
-        <div class="actions">
-          <a class="btn" href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">The Bip box guide</a>
-        </div>
-      </section>
+  <section class="section" aria-labelledby="ways-title">
+    <div class="wrap">
+      <h2 id="ways-title">Two ways to start</h2>
+      <div class="cards">
+        <section class="card" aria-labelledby="way1">
+          <h3 id="way1">1. One command</h3>
+          <p>You have a computer that can stay on, with Ubuntu 22.04+ or Debian 12+ (an old PC, a laptop or a mini-PC).
+            Type this on it:</p>
+          <pre><code>curl -fsSL https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh | bash</code></pre>
+          <p>It installs what's missing, then shows a QR code. Scan it with your phone, on your home Wi-Fi,
+            and finish there with big buttons.</p>
+          <div class="actions">
+            <a class="btn secondary" href="https://github.com/bip-apps/bip-home#readme">Read the full guide</a>
+          </div>
+        </section>
+        <section class="card" aria-labelledby="way2">
+          <h3 id="way2">2. The Bip box, no commands</h3>
+          <p>Turn a small <strong>Raspberry Pi 5</strong> (or a mini-PC) into a Bip box. Prepare its memory card on your
+            computer, copy two small files onto it, plug it into your internet router, and finish in your browser
+            at <code>http://bip.local:8090</code>.</p>
+          <p>The guide has a shopping list and every step.</p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">The Bip box guide</a>
+          </div>
+        </section>
+      </div>
+      <p>Like to read a script before running it? Good habit. Download it, read it, then run it:
+        the <a href="https://github.com/bip-apps/bip-home#easiest-way-set-up-in-your-browser">guide</a> shows how.</p>
     </div>
-    <p>Like to read a script before running it? Good habit. Download it, read it, then run it:
-      the <a href="https://github.com/bip-apps/bip-home#easiest-way-set-up-in-your-browser">guide</a> shows how.</p>
+  </section>
 
-    <h2>What you need</h2>
-    <ul class="checks">
-      <li>A computer that stays on: BipPlay needs 4 GB of memory (8 GB is better); BipPic, or both apps, need 8 GB.</li>
-      <li>Disk space: 50 GB for BipPlay; for BipPic, room for all your photos and videos, and a bit more.</li>
-      <li>Your normal home internet. <strong>Nothing is opened on your router.</strong></li>
-      <li>About an hour, mostly waiting.</li>
-    </ul>
+  <section class="section alt" aria-labelledby="need-title">
+    <div class="wrap narrow">
+      <h2 id="need-title">What you need</h2>
+      <ul class="checks">
+        <li>A computer that stays on: BipPlay needs 4 GB of memory (8 GB is better); BipPic, or both apps, need 8 GB.</li>
+        <li>Disk space: 50 GB for BipPlay; for BipPic, room for all your photos and videos, and a bit more.</li>
+        <li>Your normal home internet. <strong>Nothing is opened on your router.</strong></li>
+        <li>About an hour, mostly waiting.</li>
+      </ul>
 
-    <h2>The four questions</h2>
-    <ol class="steps">
-      <li><strong>Your email.</strong> It becomes your admin account, on your server. It is never sent anywhere.</li>
-      <li><strong>Your time zone.</strong> For bedtime, night downloads and photo dates.</li>
-      <li><strong>Which apps:</strong> BipPlay, BipPic, or both.</li>
-      <li><strong>How your phones reach the server:</strong> only on your home Wi-Fi, from anywhere with Tailscale
-        (a free private network for your own devices; recommended), or with your own web address.</li>
-    </ol>
+      <h2 id="questions-title" class="space-top">The four questions</h2>
+      <ol class="steps">
+        <li><strong>Your email.</strong> It becomes your admin account, on your server. It is never sent anywhere.</li>
+        <li><strong>Your time zone.</strong> For bedtime, night downloads and photo dates.</li>
+        <li><strong>Which apps:</strong> BipPlay, BipPic, or both.</li>
+        <li><strong>How your phones reach the server:</strong> only on your home Wi-Fi, from anywhere with Tailscale
+          (a free private network for your own devices; recommended), or with your own web address.</li>
+      </ol>
 
-    <h2>After that</h2>
-    <ul class="checks">
-      <li>An <strong>admin page</strong> on your home Wi-Fi: status, "Invite someone", "Connect a device", backups and updates.</li>
-      <li><strong>Nightly backups</strong> of your settings and data. Updates go back to the previous version by themselves if something fails.</li>
-      <li><strong>Coming soon: back up at a friend's.</strong> Two households with Bip boxes will keep an encrypted copy of each other's photos.
-        Your friend won't be able to look at them.</li>
-    </ul>
+      <h2 id="after-title" class="space-top">After that</h2>
+      <ul class="checks">
+        <li>An <strong>admin page</strong> on your home Wi-Fi: status, "Invite someone", "Connect a device", backups and updates.</li>
+        <li><strong>Nightly backups</strong> of your settings and data. Updates go back to the previous version by themselves if something fails.</li>
+        <li><strong>Coming soon: back up at a friend's.</strong> Two households with Bip boxes will keep an encrypted copy of each other's photos.
+          Your friend won't be able to look at them.</li>
+      </ul>
+    </div>
+  </section>
 
-    <h2>Trying it for the first time?</h2>
-    <p>The <a href="https://github.com/bip-apps/bip-home/blob/main/docs/first-try.md">first-try guide</a> walks one person through
-      the whole setup, with a checklist for a helper who watches.</p>
+  <section class="section" aria-labelledby="first-title">
+    <div class="wrap narrow">
+      <h2 id="first-title">Trying it for the first time?</h2>
+      <p>The <a href="https://github.com/bip-apps/bip-home/blob/main/docs/first-try.md">first-try guide</a> walks one person through
+        the whole setup, with a checklist for a helper who watches.</p>
 
-    <h2>Your privacy</h2>
-    <p>Everything runs on your own computer. bip-home has no telemetry, no accounts and no analytics.
-      What it connects to is listed in the <a href="https://github.com/bip-apps/bip-home#privacy">Privacy section</a>.</p>
+      <h2 id="privacy-title" class="space-top">Your privacy</h2>
+      <p>Everything runs on your own computer. bip-home has no telemetry, no accounts and no analytics.
+        What it connects to is listed in the <a href="https://github.com/bip-apps/bip-home#privacy">Privacy section</a>.</p>
 
-    <h2>Links</h2>
-    <ul>
-      <li><a href="https://github.com/bip-apps/bip-home">bip-home on GitHub</a> (the code)</li>
-      <li><a data-dl="bip-home:release" href="https://github.com/bip-apps/bip-home/releases/tag/v0.4.0">Release notes for this version</a></li>
-      <li><a href="https://github.com/bip-apps/bip-home/blob/main/LEGAL.md">Legal notice</a> ·
-        <a href="https://github.com/bip-apps/bip-home#privacy">Privacy</a> ·
-        <a href="https://github.com/bip-apps/bip-home/blob/main/SECURITY.md">Security</a> ·
-        <a href="https://github.com/bip-apps/bip-home/blob/main/LICENSE">License (MIT)</a></li>
-      <li><a href="https://github.com/bip-apps/bip-home/issues">Questions and problems</a></li>
-    </ul>
-    <p class="muted">bip-home installs Immich and other programs from their official sources, each under its own license.
-      It is not affiliated with their makers.</p>
-  </div>
+      <h2 id="links-title" class="space-top">Links</h2>
+      <ul>
+        <li><a href="https://github.com/bip-apps/bip-home">bip-home on GitHub</a> (the code)</li>
+        <li><a data-dl="bip-home:release" href="https://github.com/bip-apps/bip-home/releases/tag/v0.4.0">Release notes for this version</a></li>
+        <li><a href="https://github.com/bip-apps/bip-home/blob/main/LEGAL.md">Legal notice</a> ·
+          <a href="https://github.com/bip-apps/bip-home#privacy">Privacy</a> ·
+          <a href="https://github.com/bip-apps/bip-home/blob/main/SECURITY.md">Security</a> ·
+          <a href="https://github.com/bip-apps/bip-home/blob/main/LICENSE">License (MIT)</a></li>
+        <li><a href="https://github.com/bip-apps/bip-home/issues">Questions and problems</a></li>
+      </ul>
+      <p class="muted">bip-home installs Immich and other programs from their official sources, each under its own license.
+        It is not affiliated with their makers.</p>
+    </div>
+  </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <p><strong>This site has no tracking.</strong> No cookies, no analytics, no outside fonts or scripts.</p>
+    <p class="no-tracking"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>This site has no tracking.</strong> No cookies, no analytics, no outside fonts or scripts.</span></p>
     <p>Made by the bip-apps contributors. Free and open source, provided as is, without warranty. <a href="/legal/">Legal, privacy and security</a>.</p>
     <p class="small">BipPlay, BipPic and bip-home are independent projects. They are not affiliated with, endorsed by or sponsored by
-      YouTube, Google, Amazon or Immich. YouTube and Google are trademarks of Google LLC; Fire TV and Amazon are trademarks of
-      Amazon.com, Inc. or its affiliates; Immich and other names are trademarks of their owners. They are named here only to say what the apps work with.</p>
-    <p class="small"><a href="https://github.com/bip-apps">bip-apps on GitHub</a> · <a href="https://github.com/bip-apps/bip-apps.github.io">Source of this site</a></p>
+      YouTube, Google, Amazon, Immich or NASA. YouTube and Google are trademarks of Google LLC; Fire TV and Amazon are trademarks of
+      Amazon.com, Inc. or its affiliates; Immich and other names are trademarks of their owners. They are named here only to say what the apps work with.
+      Photos and videos shown from NASA are public domain; NASA does not endorse this site.</p>
+    <p class="small"><a href="https://github.com/bip-apps">bip-apps on GitHub</a> · <a href="https://github.com/bip-apps/bip-apps.github.io">Source of this site</a> · <a href="/legal/#credits">Image credits</a></p>
   </div>
 </footer>
 </body>
