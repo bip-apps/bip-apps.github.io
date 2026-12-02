@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BipPlay: videos with no ads, and a kids mode</title>
+<meta name="description" content="BipPlay is a free, open-source video app for Android phones, Fire TV and Android TV. No ads, no tracking, and a safer kids mode with your own home server.">
+<meta name="author" content="the bip-apps contributors">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/bip-home.svg" alt="" width="36" height="36">Bip apps</a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/play/" aria-current="page">BipPlay</a></li>
+        <li><a href="/pic/">BipPic</a></li>
+        <li><a href="/home/">bip-home</a></li>
+        <li><a href="/tv/">TV</a></li>
+        <li><a href="/legal/">Legal</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="app-head">
+      <img src="/img/bipplay-192.png" srcset="/img/bipplay-384.png 2x" width="96" height="96" alt="BipPlay icon: a play button with a small orbit">
+      <div>
+        <h1>BipPlay</h1>
+        <p>Videos with no ads, and a kids mode. For Android phones, Fire TV and Android TV.</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" data-dl="BipPlay:phone" href="https://github.com/bip-apps/BipPlay/releases/download/v0.22.1/BipPlay-0.22.1.apk">
+        <span class="btn-stack">Download for phones<small>Android 10+ · version <span data-ver="BipPlay">0.22.1</span> · <span data-size="BipPlay:phone">65 MB</span></small></span></a>
+      <a class="btn secondary" data-dl="BipPlay:tv" href="https://github.com/bip-apps/BipPlay/releases/download/v0.22.1/BipPlay-TV-0.22.1.apk">
+        <span class="btn-stack">Download for TV<small>Fire TV, Android TV · <span data-size="BipPlay:tv">64 MB</span></small></span></a>
+    </div>
+    <p>New to installing apps from outside the Play Store? <a href="/#install-title">Here's how, step by step</a>.
+      On a Fire TV, see the <a href="/tv/">TV page</a>.</p>
+
+    <div class="note" data-preview="BipPlay">
+      <p><strong>Try the preview (<span data-ver="BipPlay:preview">0.23.0 preview 2</span>).</strong> A test version with new things:
+        free, legal video sources next to YouTube (NASA, Blender open movies, Internet Archive, Wikimedia Commons, PeerTube and podcasts),
+        each video showing its source and licence, and a smarter, safer search for kids.
+        It may have more bugs, and going back to the stable version means uninstalling first.
+        <a data-dl="BipPlay:preview" href="https://github.com/bip-apps/BipPlay/releases/tag/v0.23.0-preview.2">Get the preview on GitHub</a>.</p>
+    </div>
+
+    <h2>What it does</h2>
+    <ul class="checks">
+      <li><strong>No ads.</strong> Watch YouTube videos without ads and without signing in to a Google account.</li>
+      <li>Search, channels, playlists, subscriptions, history and likes.</li>
+      <li>Keeps playing in the background, with controls in the notification.</li>
+      <li>Download a video or just its sound, to watch later without internet.</li>
+      <li>Skips sponsor segments for you (you can turn it off).</li>
+      <li><strong>Bip</strong>, a small friendly robot who greets the kids and says goodnight at bedtime.</li>
+      <li>A TV app made for the remote.</li>
+    </ul>
+
+    <h2>Even better with your own home server</h2>
+    <p>BipPlay works on its own. With a small server at home, you also get:</p>
+    <ul class="checks">
+      <li>Subscriptions, history and likes on all your phones and TVs.</li>
+      <li>Family profiles and a parent PIN.</li>
+      <li><strong>A kids mode:</strong> kids channels picked by age, other videos checked at home,
+        an "Ask a parent" button, daily time limits, bedtime, and a weekly family report.</li>
+      <li>"Watch on…": send a video from your phone to the TV. Use the phone as a remote.</li>
+      <li>Connect a new phone or TV with a QR code or an 8-letter code. No long passwords.</li>
+    </ul>
+    <p class="muted">The kids mode helps parents. It is not a guarantee: no filter is perfect, and parents stay in charge.</p>
+
+    <h2>Your own server</h2>
+    <p><a href="/home/">bip-home</a> sets up your home server for you. On a Linux computer that stays on, type one command:</p>
+    <pre><code>curl -fsSL https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh | bash</code></pre>
+    <p>Then finish on your phone, with big buttons. No commands at all? Make a <a href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">Bip box</a>
+      from a small Raspberry Pi.</p>
+
+    <h2>Your privacy</h2>
+    <p>No account with us, no ads, no analytics, no trackers. Nothing is sent to the people who make BipPlay.
+      The app talks to YouTube to get videos, and to your own server if you have one.
+      The full list is in <a href="https://github.com/bip-apps/BipPlay/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+
+    <h2>Screenshots</h2>
+    <p class="muted">Coming soon.</p>
+
+    <h2>Links</h2>
+    <ul>
+      <li><a href="https://github.com/bip-apps/BipPlay">BipPlay on GitHub</a> (the code)</li>
+      <li><a href="https://github.com/bip-apps/BipPlay/releases">All versions and release notes</a></li>
+      <li><a href="https://github.com/bip-apps/BipPlay/blob/main/LEGAL.md">Legal notice</a> ·
+        <a href="https://github.com/bip-apps/BipPlay/blob/main/PRIVACY.md">Privacy</a> ·
+        <a href="https://github.com/bip-apps/BipPlay/blob/main/SECURITY.md">Security</a> ·
+        <a href="https://github.com/bip-apps/BipPlay/blob/main/LICENSE">License (GPL-3.0-or-later)</a></li>
+      <li><a href="https://github.com/bip-apps/BipPlay/issues">Questions and problems</a></li>
+    </ul>
+    <p class="muted">BipPlay is not affiliated with, endorsed by or sponsored by YouTube or Google.
+      "YouTube" is a trademark of Google LLC, used here only to say which videos the app can play.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>This site has no tracking.</strong> No cookies, no analytics, no outside fonts or scripts.</p>
+    <p>Made by the bip-apps contributors. Free and open source, provided as is, without warranty. <a href="/legal/">Legal, privacy and security</a>.</p>
+    <p class="small">BipPlay, BipPic and bip-home are independent projects. They are not affiliated with, endorsed by or sponsored by
+      YouTube, Google, Amazon or Immich. YouTube and Google are trademarks of Google LLC; Fire TV and Amazon are trademarks of
+      Amazon.com, Inc. or its affiliates; Immich and other names are trademarks of their owners. They are named here only to say what the apps work with.</p>
+    <p class="small"><a href="https://github.com/bip-apps">bip-apps on GitHub</a> · <a href="https://github.com/bip-apps/bip-apps.github.io">Source of this site</a></p>
+  </div>
+</footer>
+</body>
+</html>

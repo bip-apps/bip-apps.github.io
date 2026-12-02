@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BipPic: your family photos, at home</title>
+<meta name="description" content="BipPic is a free, open-source photo app for families, on your own home server. Back up, share and show your photos on the TV. No cloud account, no ads, no tracking.">
+<meta name="author" content="the bip-apps contributors">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/bip-home.svg" alt="" width="36" height="36">Bip apps</a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/play/">BipPlay</a></li>
+        <li><a href="/pic/" aria-current="page">BipPic</a></li>
+        <li><a href="/home/">bip-home</a></li>
+        <li><a href="/tv/">TV</a></li>
+        <li><a href="/legal/">Legal</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="app-head">
+      <img src="/img/bippic-192.png" srcset="/img/bippic-384.png 2x" width="96" height="96" alt="BipPic icon">
+      <div>
+        <h1>BipPic</h1>
+        <p>Your family photos, on your own server. For Android phones, Fire TV and Android TV.</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <p><strong>BipPic needs a home server.</strong> Your photos live on a computer at home, not in a cloud.
+        <a href="/home/">bip-home</a> can set it up for you. BipPic is built on Immich, a free photo server.</p>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" data-dl="BipPic:phone" href="https://github.com/bip-apps/BipPic/releases/download/v0.10.0/BipPic-0.10.0.apk">
+        <span class="btn-stack">Download for phones<small>Android 10+ · version <span data-ver="BipPic">0.10.0</span> · <span data-size="BipPic:phone">112 MB</span></small></span></a>
+      <a class="btn secondary" data-dl="BipPic:tv" href="https://github.com/bip-apps/BipPic/releases/download/v0.10.0/BipPic-TV-0.10.0.apk">
+        <span class="btn-stack">Download for TV<small>Fire TV, Android TV · <span data-size="BipPic:tv">56 MB</span></small></span></a>
+    </div>
+    <p>New to installing apps from outside the Play Store? <a href="/#install-title">Here's how, step by step</a>.
+      On a Fire TV, see the <a href="/tv/">TV page</a>.</p>
+
+    <div class="note" data-preview="BipPic">
+      <p><strong>Try the preview (<span data-ver="BipPic:preview">0.11.0 preview 2</span>).</strong> A test version with new things:
+        a calm "Privacy check" screen that shows where you stand, and photo frames ("Grandparents mode"): a TV or an old tablet
+        shows the family's new photos and can send back a heart.
+        It may have more bugs, and going back to the stable version means uninstalling first.
+        <a data-dl="BipPic:preview" href="https://github.com/bip-apps/BipPic/releases/tag/v0.11.0-preview.2">Get the preview on GitHub</a>.</p>
+    </div>
+
+    <h2>What it does</h2>
+    <ul class="checks">
+      <li><strong>One timeline</strong> with this phone's photos and the family's, by day and by place.</li>
+      <li><strong>Automatic backup</strong> of new photos and videos to your home server, in original quality.</li>
+      <li><strong>Free up space</strong>: removes old photos from the phone once they are safe on the server
+        (Android always asks you first).</li>
+      <li>Search, people, places on a map, memories and slideshows.</li>
+      <li>Shared albums, "Send to family" and "Show on TV".</li>
+      <li>A <strong>private vault</strong>, locked on your phone: even your own server can't look inside.</li>
+      <li>On the TV: the family's photos, memories and a screensaver, made for the remote.
+        And Bip, a small robot who comments on new photos.</li>
+    </ul>
+
+    <h2>For the whole family</h2>
+    <ul class="checks">
+      <li>Sign in with a <strong>passkey</strong> (your fingerprint or face, no password to remember).</li>
+      <li><strong>Invites</strong>: you send a link, the new person installs the app, you approve.</li>
+      <li>Roles for adults and kids. Kids can sign in with a QR code, no email needed.</li>
+    </ul>
+
+    <div class="note">
+      <p><strong>Keep your own backups.</strong> BipPic is not a backup service. If the server's disk breaks,
+        only a copy somewhere else can bring your photos back. bip-home makes nightly backups of your settings
+        and photo database; copy your photos to another disk too.</p>
+    </div>
+
+    <h2>Your own server</h2>
+    <p><a href="/home/">bip-home</a> installs Immich, BipPic's server and the sign-in service for you. On a Linux computer that stays on, type one command:</p>
+    <pre><code>curl -fsSL https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh | bash</code></pre>
+    <p>Then finish on your phone, with big buttons. No commands at all? Make a <a href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">Bip box</a>
+      from a small Raspberry Pi. Prefer to do it by hand? Follow BipPic's <a href="https://github.com/bip-apps/BipPic/blob/main/server/SETUP.md">server guide</a>.</p>
+
+    <h2>Your privacy</h2>
+    <p>No account with us, no ads, no analytics, no trackers, no Google services. Your photos go only to your own server.
+      The full list is in <a href="https://github.com/bip-apps/BipPic/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+
+    <h2>Screenshots</h2>
+    <p class="muted">Coming soon.</p>
+
+    <h2>Links</h2>
+    <ul>
+      <li><a href="https://github.com/bip-apps/BipPic">BipPic on GitHub</a> (the code)</li>
+      <li><a href="https://github.com/bip-apps/BipPic/releases">All versions and release notes</a></li>
+      <li><a href="https://github.com/bip-apps/BipPic/blob/main/LEGAL.md">Legal notice</a> ·
+        <a href="https://github.com/bip-apps/BipPic/blob/main/PRIVACY.md">Privacy</a> ·
+        <a href="https://github.com/bip-apps/BipPic/blob/main/SECURITY.md">Security</a> ·
+        <a href="https://github.com/bip-apps/BipPic/blob/main/LICENSE">License (AGPL-3.0-or-later)</a></li>
+      <li><a href="https://github.com/bip-apps/BipPic/issues">Questions and problems</a></li>
+    </ul>
+    <p class="muted">BipPic works with Immich but is not made by, affiliated with, endorsed by or sponsored by the Immich team.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>This site has no tracking.</strong> No cookies, no analytics, no outside fonts or scripts.</p>
+    <p>Made by the bip-apps contributors. Free and open source, provided as is, without warranty. <a href="/legal/">Legal, privacy and security</a>.</p>
+    <p class="small">BipPlay, BipPic and bip-home are independent projects. They are not affiliated with, endorsed by or sponsored by
+      YouTube, Google, Amazon or Immich. YouTube and Google are trademarks of Google LLC; Fire TV and Amazon are trademarks of
+      Amazon.com, Inc. or its affiliates; Immich and other names are trademarks of their owners. They are named here only to say what the apps work with.</p>
+    <p class="small"><a href="https://github.com/bip-apps">bip-apps on GitHub</a> · <a href="https://github.com/bip-apps/bip-apps.github.io">Source of this site</a></p>
+  </div>
+</footer>
+</body>
+</html>
