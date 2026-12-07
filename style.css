@@ -357,7 +357,7 @@ footer.site strong { color: var(--text); }
 .story h3 { margin: 0; }
 .story p { margin: 0; }
 .story .when { font-weight: 800; color: var(--accent-ink); font-size: 0.95rem; letter-spacing: 0.04em; text-transform: uppercase; }
-.story .tags { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.story .tags, .card .tags { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .story .visual { margin-top: auto; padding-top: var(--s3); }
 
 /* ---------- Illustrations (HTML mock-ups, always labelled) ---------- */
