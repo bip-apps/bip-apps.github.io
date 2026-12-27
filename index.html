@@ -75,8 +75,10 @@
             With your own home server: family profiles, a parent PIN and a safer kids mode.</p>
           <p class="muted">In the preview: free, legal video sources such as NASA, Blender films and Wikimedia Commons.</p>
           <div class="actions">
-            <a class="btn" data-dl="BipPlay:phone" href="https://github.com/bip-apps/BipPlay/releases/download/v0.22.1/BipPlay-0.22.1.apk">
-              <span class="btn-stack">Download BipPlay<small>for Android phones · version <span data-ver="BipPlay">0.22.1</span></small></span></a>
+            <a class="btn" href="/play/#fresh-install">
+              <span class="btn-stack">Get BipPlay<small>0.29.0 preview · new installations</small></span></a>
+            <a class="btn secondary" data-dl="BipPlay:phone" href="https://github.com/bip-apps/BipPlay/releases/download/v0.22.1/BipPlay-0.22.1.apk">
+              <span class="btn-stack">Stable APK<small>version <span data-ver="BipPlay">0.22.1</span></small></span></a>
             <a class="btn secondary" href="/play/">Learn more</a>
           </div>
         </article>
@@ -88,8 +90,10 @@
             them with the family, and show them on the TV. No cloud account.</p>
           <p class="muted">BipPic needs a home server. bip-home can set one up for you.</p>
           <div class="actions">
-            <a class="btn" data-dl="BipPic:phone" href="https://github.com/bip-apps/BipPic/releases/download/v0.10.0/BipPic-0.10.0.apk">
-              <span class="btn-stack">Download BipPic<small>for Android phones · version <span data-ver="BipPic">0.10.0</span></small></span></a>
+            <a class="btn" href="/pic/#fresh-install">
+              <span class="btn-stack">Get BipPic<small>0.11.0 preview · new installations</small></span></a>
+            <a class="btn secondary" data-dl="BipPic:phone" href="https://github.com/bip-apps/BipPic/releases/download/v0.10.0/BipPic-0.10.0.apk">
+              <span class="btn-stack">Stable APK<small>version <span data-ver="BipPic">0.10.0</span></small></span></a>
             <a class="btn secondary" href="/pic/">Learn more</a>
           </div>
         </article>
@@ -107,7 +111,8 @@
           </div>
         </article>
       </div>
-      <p>On a Fire TV or Android TV? Open the <a href="/tv/">TV page</a>: it has the TV apps and a short guide.</p>
+      <div class="note"><p><strong>Already have a Bip app?</strong> Keep your installation. The new public previews use a different signing key and cannot update older installations in place. Do not uninstall to try them; local data may be lost. <a href="#safe-title">See signing information</a>.</p></div>
+      <p>On a Fire TV or Android TV? Open <a href="/tv/">bip-apps.github.io/tv</a>: it has both TV apps and an installation guide.</p>
     </div>
   </section>
 
@@ -355,8 +360,8 @@
       <h2 id="safe-title">Is it safe?</h2>
       <p>Here is what we do, in plain words. Then you decide.</p>
       <ul class="checks">
-        <li><strong>Signed with the same key, every time.</strong> Every app we publish is signed with the bip-apps key.
-          Android only installs an update over your app if it has the same signature, so someone else can't slip in a fake update.</li>
+        <li><strong>Digitally signed APKs.</strong> Android verifies the app signature before an in-place update.
+          The December 26, 2026 public previews introduce a new signing key. They are for fresh installations, not updates to older apps.</li>
         <li><strong>Open source.</strong> All the code is public on <a href="https://github.com/bip-apps">GitHub</a>.
           Anyone can read it and check what it does.</li>
         <li><strong>Nothing is sent to us.</strong> No ads, no analytics, no trackers, no account with us.
@@ -366,13 +371,17 @@
         <li><strong>No warranty.</strong> The apps are free software, made by volunteers and given "as is".
           They can have bugs. You use them at your own risk. Please read the <a href="/legal/">legal summary</a>.</li>
       </ul>
-      <p>The bip-apps key's SHA-256 certificate fingerprint is:</p>
+      <p><strong>New public preview signing certificate (SHA-256)</strong> — BipPlay 0.29.0 / BipPic 0.11.0:</p>
+      <code class="fingerprint">D7:5A:0F:05:E8:B9:C7:DE:DD:4E:BB:D7:73:19:14:C2:DB:CC:D8:67:BD:9E:EA:DC:59:AF:7B:8E:2F:CF:7D:86</code>
+      <p><strong>Older stable signing certificate (SHA-256)</strong>:</p>
       <code class="fingerprint">65:4F:A1:06:06:39:9B:1C:94:10:A1:1A:A4:58:8E:FC:13:6C:37:7C:B7:8D:26:7D:7F:1B:58:43:82:06:C5:37</code>
       <details>
         <summary>For the curious: how to check a download yourself</summary>
-        <p>Each release on GitHub has a file called <code>SHA256SUMS.txt</code> with a checksum for every app file.
-          On a computer with the Android SDK, <code>apksigner verify --print-certs BipPlay-0.22.1.apk</code> shows the
-          "SHA-256 digest" of the signing certificate. It should be the fingerprint above (written in lower case, without the colons).</p>
+        <p>The preview release assets include <code>SHA256SUMS</code> for the APK files.
+          See the <a href="https://github.com/bip-apps/BipPlay/releases/tag/v0.29.0-migration.1">BipPlay release</a>
+          or <a href="https://github.com/bip-apps/BipPic/releases/tag/v0.11.0-migration.1">BipPic release</a>.
+          On a computer with the Android SDK, <code>apksigner verify --print-certs BipPlay-0.29.0.apk</code> shows the signing certificate's SHA-256 digest.
+          Compare it with the matching release fingerprint above (ignore colons and capitalization).</p>
       </details>
     </div>
   </section>
@@ -383,18 +392,17 @@
       <h2 id="install-title">How to install an app on an Android phone</h2>
       <p>The Bip apps are not in the Play Store. You install them from this site. It takes a minute.</p>
       <ol class="steps">
-        <li>On your phone, tap a big <strong>Download</strong> button above. The file is big (BipPlay: about <span data-size="BipPlay:phone">65 MB</span>; BipPic: about <span data-size="BipPic:phone">112 MB</span>), so Wi-Fi is best.</li>
+        <li>On your phone, choose BipPlay or BipPic above. If this is your first installation, you can try the new public preview. If you already use the app, keep it installed. The files are large, so Wi-Fi is best.</li>
         <li>When the download is finished, tap <strong>Open</strong> (or open it from your Downloads).</li>
         <li>The first time, Android says your browser isn't allowed to install apps. Tap <strong>Settings</strong>,
           turn on <strong>Allow from this source</strong>, then go back. <em>You only do this once.</em></li>
         <li>Tap <strong>Install</strong>.</li>
       </ol>
       <div class="note">
-        <p>Because the app doesn't come from the Play Store, Google Play Protect may show a warning.
-          That is normal for apps from outside the store. If you downloaded it from this site, you can choose to install anyway.
-          Want to be extra careful? Check the signature (see "Is it safe?" above).</p>
+        <p>Android may show a warning for apps installed outside the Play Store. Check the source and signature before installing.
+          Do not bypass a warning that identifies the file as harmful; stop and report it on the project's GitHub page.</p>
       </div>
-      <p>Updates install over the old version, and keep your settings.</p>
+      <p>In-place updates require a compatible signing key. The December 2026 preview signing-key transition is not an in-place update path from the older stable APKs. Keep your current installation and back up your data.</p>
     </div>
   </section>
 
@@ -433,8 +441,14 @@
       <details id="faq-preview">
         <summary>What is a "preview"?</summary>
         <p>A preview is a test version with new features, for people who like to try things early. It may have more bugs.
-          The normal (stable) version is the one on the big Download buttons. Going back from a preview to the stable version
-          means uninstalling the app first. On this site, features that are only in the preview carry a <span class="tag preview">Preview</span> label.</p>
+          The previous stable versions remain available. The new previews have a new signing key and are for fresh installs only.
+          Do not uninstall an existing app to switch versions. Features that are only in the preview carry a <span class="tag preview">Preview</span> label.</p>
+      </details>
+      <details>
+        <summary>Will I need a domain name for my home server?</summary>
+        <p>We are developing Bip Connect to make home Wi-Fi discovery and approved device pairing easier without a registered domain name.
+          A domain or other secure remote connection will be optional. This is a development goal, not a feature of the current downloads.
+          Follow the current app's setup guide until the new connection system has been tested on real devices.</p>
       </details>
       <details>
         <summary>Are the pictures on this site real?</summary>
