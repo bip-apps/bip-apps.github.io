@@ -19,7 +19,8 @@
     <p>Pick an app with your remote and press the middle button. It downloads, then press <strong>Install</strong>.</p>
 
     <h2>Install on a new TV</h2>
-    <p>Public previews, for fresh installations only.</p>
+    <p>Public previews, for fresh installations only. If you already have either app, keep your existing installation.</p>
+    <p class="note"><strong>Important:</strong> the new preview signing key cannot update older installations in place. Do not uninstall an existing app to try it; local data may be lost.</p>
     <div class="tv-links">
       <a class="tv-link" href="https://github.com/bip-apps/BipPlay/releases/download/v0.29.0-migration.1/BipPlay-TV-0.29.0.apk">
         <img src="/img/bipplay-192.png" width="96" height="96" alt="">
@@ -30,9 +31,7 @@
         <span>BipPic for TV<small>Family photos · version 0.11.0 · preview</small></span>
       </a>
     </div>
-    <p class="note"><strong>Already using a Bip app?</strong> Keep your existing installation, including private family versions.
-      The new public preview uses a different signing key and cannot update an older installation in place.
-      Do not uninstall an existing app without backing up your data.</p>
+    <p><a href="https://github.com/bip-apps/BipPlay/releases/tag/v0.29.0-migration.1">BipPlay checksums</a> · <a href="https://github.com/bip-apps/BipPic/releases/tag/v0.11.0-migration.1">BipPic checksums</a> · <a href="/#safe-title">Signing information</a></p>
 
     <h2>Stable releases</h2>
     <div class="tv-links">
@@ -63,7 +62,9 @@
       <li>When it asks, press <strong>Install</strong>, then <strong>Done</strong>. Downloader may offer to delete the file: say <strong>Delete</strong>, it saves space.</li>
     </ol>
     <p>Android TV: the same steps. When the TV asks, allow Downloader (or your browser) to install apps.</p>
-    <p>BipPic needs your family's home server. BipPlay works on its own; the TV links to your phone with a QR code or an 8-letter code.</p>
+    <p>BipPic needs your family's home server. BipPlay can work on its own. For family pairing, use the current in-app setup instructions.
+      If your server cannot be reached, check that the TV and server are on the same home network and any VPN allows local connections.
+      Automatic local discovery and simplified approval are under development, not yet part of these downloads.</p>
 
     <p class="muted">Digitally signed APKs. Free and open source, provided as is, without warranty.
       More on a phone or computer: <strong>bip-apps.github.io</strong>. <a href="/">Home page</a> · <a href="/legal/">Legal</a></p>
