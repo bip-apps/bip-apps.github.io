@@ -33,6 +33,8 @@ git commit -am "Links: BipPlay 0.23.0" && git push
 pre-release newer than the stable release exists. The links it manages carry `data-dl`,
 `data-ver`, `data-size` and `data-preview` attributes (see the top of `update-links.py`).
 
+During the December 2026 signing-key transition, the fresh-install preview buttons, both certificate fingerprints, compatibility warnings, and checksums links are maintained explicitly in the home, play, pic and TV pages. Verify the exact release tag, asset names and certificate fingerprint before changing them. Never present a new signing key as an in-place update. Keep old stable downloads available until a verified migration is ready.
+
 Features that exist only in a preview carry a label `<span class="tag preview" data-preview-of="BipPic">Preview</span>`.
 The script never changes those, but when an app has no newer preview any more it prints a reminder with the
 pages to check: remove the label if the feature shipped, or the text if it was dropped.
