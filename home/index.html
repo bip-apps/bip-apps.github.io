@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>bip-home: your own home server, in one step</title>
+<title>Bip Home — set up your own private home server</title>
 <meta name="description" content="bip-home sets up a home server for BipPlay and BipPic, with one command or with a Bip box. Free, open source, no telemetry.">
 <meta name="author" content="the bip-apps contributors">
 <meta name="color-scheme" content="light dark">
@@ -35,8 +35,8 @@
       <div class="app-head">
         <img src="/img/bip-home.svg" width="96" height="96" alt="bip-home icon: a small house">
         <div>
-          <h1 id="app-title">bip-home</h1>
-          <p>Your own home server for BipPlay and BipPic, in one step. Version <span data-ver="bip-home">0.6.0</span>.</p>
+          <h1 id="app-title">Bip Home</h1>
+          <p>Your private home for BipPlay and BipPic. Version <span data-ver="bip-home">0.6.0</span>.</p>
         </div>
       </div>
       <p class="lead space-top">A "home server" is a computer that stays on at home and keeps your family's photos, videos and settings.
@@ -83,8 +83,10 @@
         <section class="card" aria-labelledby="way1">
           <h3 id="way1">1. One command</h3>
           <p>You have a computer that can stay on, with Ubuntu 22.04+ or Debian 12+ (an old PC, a laptop or a mini-PC).
-            Type this on it:</p>
-          <pre><code>curl -fsSL https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh | bash</code></pre>
+            Download and review the installer on that computer before running it:</p>
+          <pre><code>curl -fsSL -o install.sh https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh
+less install.sh
+bash install.sh --web</code></pre>
           <p>It installs what's missing, then shows a QR code. Scan it with your phone, on your home Wi-Fi,
             and finish there with big buttons.</p>
           <div class="actions">
@@ -102,8 +104,7 @@
           </div>
         </section>
       </div>
-      <p>Like to read a script before running it? Good habit. Download it, read it, then run it:
-        the <a href="https://github.com/bip-apps/bip-home#easiest-way-set-up-in-your-browser">guide</a> shows how.</p>
+      <p>Already running a home server or Immich? <strong>Do not reinstall over it.</strong> Back up your data first and check the <a href="https://github.com/bip-apps/bip-home#honest-limits">current compatibility limits</a>. The installer makes system changes and may request administrator privileges.</p>
     </div>
   </section>
 
@@ -123,14 +124,20 @@
         <li><strong>Your time zone.</strong> For bedtime, night downloads and photo dates.</li>
         <li><strong>Which apps:</strong> BipPlay, BipPic, or both.</li>
         <li><strong>How your phones reach the server:</strong> only on your home Wi-Fi, from anywhere with Tailscale
-          (a free private network for your own devices; recommended), or with your own web address.</li>
+          (a private network for authorized devices), or with your own optional web address. Choose Home Wi-Fi if you only want to start at home; there is no domain requirement.</li>
       </ol>
 
+      <h2 id="network-title" class="space-top">Start at home. Add remote access when you need it.</h2>
+      <div class="cards">
+        <section class="card"><h3>Home Wi-Fi</h3><p>No domain or external account required. Use the installer’s pairing QR code with the current apps, which verify the server certificate. BipPic home-only mode currently uses password sign-in; passkeys and family invites require Tailscale or a domain.</p></section>
+        <section class="card"><h3>Private remote access</h3><p>Choose Tailscale if you want access away from home. It must be set up on your authorized devices. A personal domain is optional, not required.</p></section>
+      </div>
+      <p class="muted">The existing administration page is local-network HTTP. Use only a trusted home network, do not publish the administration port, and never reuse a sensitive password there.</p>
       <h2 id="after-title" class="space-top">After that</h2>
       <ul class="checks">
         <li>An <strong>admin page</strong> on your home Wi-Fi: status, "Invite someone", "Connect a device", backups and updates.</li>
-        <li><strong>Nightly backups</strong> of your settings and data.</li>
-        <li><strong>Automatic safe updates</strong> every Sunday night, right after the backup. Anything that doesn't come back healthy goes back to the previous version by itself. You can turn them off on the admin page.</li>
+        <li><strong>Nightly backups</strong> of settings and databases. Original photos need a separate backup; see the <a href="https://github.com/bip-apps/bip-home#backups">backup guide</a>.</li>
+        <li><strong>Automatic updates</strong> every Sunday night, after a backup, with health checks and application rollback. Database upgrades can need manual recovery; keep a separate backup. You can turn automatic updates off on the admin page.</li>
         <li><strong>Back up at a friend's.</strong> Two households with Bip boxes keep an encrypted copy of each other's photos.
           Your friend can't look at them, and can't delete your history.
           <a href="https://github.com/bip-apps/bip-home/blob/main/docs/buddy.md">How it works, step by step</a>.</li>
@@ -144,6 +151,9 @@
       <p>The <a href="https://github.com/bip-apps/bip-home/blob/main/docs/first-try.md">first-try guide</a> walks one person through
         the whole setup, with a checklist for a helper who watches.</p>
 
+      <h2 id="connect-title" class="space-top">What comes next: Bip Connect</h2>
+      <p>We are developing a common connection experience inside BipPlay and BipPic: finding your own Bip Home on your local network, reconnecting securely through authorized remote access, and managing custom circles with explicit sharing permissions. These improvements are in development; automatic discovery and custom-circle management are not promised by the current stable downloads.</p>
+      <p>The publicly distributed apps are designed for your own home environment, not a developer’s personal server.</p>
       <h2 id="privacy-title" class="space-top">Your privacy</h2>
       <p>Everything runs on your own computer. bip-home has no telemetry, no accounts and no analytics.
         What it connects to is listed in the <a href="https://github.com/bip-apps/bip-home#privacy">Privacy section</a>.</p>
