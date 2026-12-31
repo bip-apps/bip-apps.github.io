@@ -160,11 +160,24 @@ bash install.sh --web</code></pre><p class="small muted">Read the <a href="https
         <article class="setup-choice">
           <span class="device-shape tablet-shape" aria-hidden="true"></span>
           <h3>Ready-to-use Bip Home Box</h3>
-          <p>Planned: plug in Ethernet and power, discover your preinstalled box, then claim it with its own private ownership QR code. A blank computer still requires a trusted boot image or preinstallation. The zero-touch image is not available yet.</p>
+          <p>Planned: plug in Ethernet and power, discover your preinstalled <a href="#bip-os">Bip OS</a> box, then claim it with its own private ownership QR code. A blank computer still requires a trusted boot image or preinstallation. The zero-touch image is not available yet.</p>
         </article>
       </div>
       <aside class="setup-security"><strong>Stay in control.</strong> The existing trusted administrator account authorizes setup once. The app does not ask for a server sudo password. No router port opening, public install endpoint or universal device password. The headless installer does not replace existing installations.</aside>
       <p><a href="https://github.com/bip-apps/bip-home/blob/develop/connect-core-home/docs/headless-installer.md">Read the development headless guide</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="bip-os" aria-labelledby="bip-os-title">
+    <div class="wrap">
+      <div class="section-head"><span class="setup-status planned">In development · no OS download yet</span><h2 id="bip-os-title">Bip OS: your own private home appliance</h2><p class="lead">A planned Linux-based appliance platform for a dedicated server. Same Bip Home services, same BipPlay and BipPic apps.</p></div>
+      <div class="setup-choices">
+        <article class="setup-choice"><img class="choice-app" src="/img/bip-home.svg" width="54" height="54" alt=""><h3>Bip Home software</h3><p>Already have a supported Linux computer? Use the existing desktop or headless installation path. Do not reimage a working server.</p><a href="#phone-setup">See setup preview</a></article>
+        <article class="setup-choice"><span class="device-shape tablet-shape" aria-hidden="true"></span><h3>Bip OS image</h3><p>For a dedicated mini-PC, with Raspberry Pi as a separate later target. The first development baseline is Ubuntu Server LTS. A verified generic bootable image is not built yet. Image installation will require explicit disk selection and backups.</p></article>
+        <article class="setup-choice"><span class="code-symbol" aria-hidden="true">▦</span><h3>Bip Home Box</h3><p>Our proposed preinstalled appliance: connect power and Ethernet, discover the device in a Bip app and scan its unique private ownership QR. No shared default password, domain or public setup endpoint.</p></article>
+      </div>
+      <aside class="setup-security"><strong>Development milestone.</strong> Offline per-device identity and ownership-code generation, one-time claim persistence, replay refusal and certificate verification have passed isolated tests. Actual discovery, Android ownership enrollment, a bootable signed image and real hardware validation still require development. The prior public releases remain unchanged.</aside>
+      <p><a href="https://github.com/bip-apps/bip-home/blob/develop/connect-core-home/docs/bip-os.md">Follow the Bip OS development architecture</a></p>
     </div>
   </section>
 
