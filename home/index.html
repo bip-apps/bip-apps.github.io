@@ -132,13 +132,13 @@ bash install.sh --web</code></pre><p class="small muted">Read the <a href="https
           <span class="example-label">Illustration · development preview</span>
         </div>
         <ol class="preview-timeline">
-          <li><h3>Prepare once on the computer</h3><p>Open the Linux Bip Home Setup Assistant, select <strong>On my phone</strong> and authorize preparation on the computer. An existing SSH login is required in the pilot. A Windows Setup Assistant is planned.</p></li>
-          <li><h3>Open BipPlay or BipPic</h3><p>In the development app, choose <strong>Set up a new Bip Home</strong> and scan the code shown by your own computer. No separate Bip Connect app is needed.</p></li>
-          <li><h3>Confirm identity and connect</h3><p>Check the code came from your computer and enter the existing SSH login only inside the app. The pilot checks the server’s SSH key and opens a local browser page through an encrypted SSH connection. Administrator approval stays on the computer.</p></li>
-          <li><h3>Choose apps and install</h3><p>Choose local access, review the plan and install. Keep the connection open until verification completes; then pair personal phones and TVs.</p></li>
+          <li><h3>Prepare once on the computer</h3><p>Open the Linux Bip Home Setup Assistant, select <strong>On my phone</strong> and authorize preparation on the computer. The new home Wi-Fi pilot does not require SSH. If Wi-Fi pairing is unavailable, finish on the computer. Windows setup is planned.</p></li>
+          <li><h3>Open BipPlay or BipPic</h3><p>On the same home Wi-Fi, open the matching development app, choose <strong>Set up a new Bip Home</strong> and scan the code shown by your own computer. No separate Bip Connect app is needed.</p></li>
+          <li><h3>Confirm identity and connect</h3><p>Confirm the code came directly from your computer. The app verifies the temporary certificate from the QR code and opens a local browser page through an encrypted connection. No server password is entered on your phone. Administrator approval stays on the computer.</p></li>
+          <li><h3>Choose apps and install</h3><p>Choose local access, review the plan and install. Keep the computer setup window and phone connection open until verification completes; then pair personal phones and TVs. The scan code expires after ten minutes.</p></li>
         </ol>
       </div>
-      <div class="setup-security"><strong>What is ready?</strong> The graphical Linux package, SSH-based phone connection and setup checks have been developed and tested in isolation. A real clean-machine installation, automatic discovery, device pairing and signed public release still need verification. Windows support is not implemented. No public preview download is linked here.</div>
+      <div class="setup-security"><strong>What is ready?</strong> The graphical Linux installer and new QR-based direct home Wi-Fi transport have passed isolated fixture tests; app builds and real clean-machine installation still require verification. Automatic discovery, remote setup and signed public release remain pending. The advanced existing SSH option is retained. Windows support is not implemented. No public preview download is linked here.</div>
       <p><a href="https://github.com/bip-apps/bip-home/pull/1">Follow the installer development</a></p>
     </div>
   </section>
