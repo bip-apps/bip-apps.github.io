@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bip Home — set up your own private home server</title>
-<meta name="description" content="bip-home sets up a home server for BipPlay and BipPic, with one command or with a Bip box. Free, open source, no telemetry.">
+<title>Bip Home — step-by-step home server setup</title>
+<meta name="description" content="Learn to set up Bip Home for BipPlay and BipPic, connect your phone and TV, and preview the new private phone-led installation workflow.">
 <meta name="author" content="the bip-apps contributors">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home/setup.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -29,147 +30,138 @@
   </div>
 </header>
 
-<main id="main">
-  <section class="hero" aria-labelledby="app-title">
-    <div class="wrap narrow">
-      <div class="app-head">
-        <img src="/img/bip-home.svg" width="96" height="96" alt="bip-home icon: a small house">
-        <div>
-          <h1 id="app-title">Bip Home</h1>
-          <p>Your private home for BipPlay and BipPic. Version <span data-ver="bip-home">0.6.0</span>.</p>
+<main id="main" class="home-guide">
+  <section class="hero setup-hero" aria-labelledby="app-title">
+    <div class="wrap setup-hero-grid">
+      <div>
+        <div class="setup-brand"><img src="/img/bip-home.svg" alt="" width="56" height="56"><span>Bip Home</span></div>
+        <h1 id="app-title">Your family’s digital home.</h1>
+        <p class="lead">Turn a spare Linux computer into your own home server. Watch with BipPlay, keep photos with BipPic, and connect your devices without needing a domain.</p>
+        <div class="btn-row">
+          <a class="btn" href="#start">Start with the available version</a>
+          <a class="btn secondary" href="#phone-setup">Preview phone-led setup</a>
         </div>
+        <p class="small muted">Current early release: <span data-ver="bip-home">0.6.0</span>. The new graphical and in-app installer is in development, not a public download yet.</p>
       </div>
-      <p class="lead space-top">A "home server" is a computer that stays on at home and keeps your family's photos, videos and settings.
-        Setting one up by hand takes an hour or two. bip-home does it for you: it asks four questions,
-        installs everything, and ends with a QR code to scan with your phone.</p>
-      <div class="note">
-        <p><strong>Early version.</strong> Setting up BipPlay is tested from start to finish. Setting up BipPic automates
-          every step of its guide, but hasn't yet been run from start to finish on a brand-new computer.
-          bip-home changes the computer it runs on: keep your own backups.</p>
+      <figure class="setup-network" aria-labelledby="network-caption">
+        <div class="network-top">
+          <div class="network-app"><img src="/img/bipplay-192.png" width="54" height="54" alt=""><strong>BipPlay</strong><small>Videos</small></div>
+          <div class="network-app"><img src="/img/bippic-192.png" width="54" height="54" alt=""><strong>BipPic</strong><small>Photos</small></div>
+        </div>
+        <div class="network-lines" aria-hidden="true"></div>
+        <div class="network-core"><span class="network-dot"></span><div><strong>Bip Connect</strong><small>Built into the apps · development</small></div></div>
+        <div class="network-stem" aria-hidden="true"></div>
+        <div class="network-home"><div class="server-case" aria-hidden="true"><i></i><i></i><i></i></div><div><strong>Bip Home</strong><small>Your own computer</small></div><span class="network-lock" aria-label="Private">Private</span></div>
+        <div class="network-stem" aria-hidden="true"></div>
+        <div class="network-devices"><div><span class="device-shape tablet-shape" aria-hidden="true"></span>Phone</div><div><span class="device-shape tv-shape" aria-hidden="true"></span>TV</div><div><span class="device-shape laptop-shape" aria-hidden="true"></span>Computer</div></div>
+        <figcaption id="network-caption">Your data lives on your computer, not a Bip cloud. Diagram of the intended integrated experience.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="start" aria-labelledby="start-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="start-title">Choose your starting point</h2><p>Follow the route that matches what you already have.</p></div>
+      <div class="setup-choices">
+        <article class="setup-choice">
+          <img class="choice-app" src="/img/bipplay-192.png" width="54" height="54" alt="">
+          <h3>I just want to watch</h3>
+          <p>Use BipPlay on its own. You don’t need a server to start watching.</p>
+          <a class="btn secondary" href="/play/">Get BipPlay</a>
+        </article>
+        <article class="setup-choice">
+          <img class="choice-app" src="/img/bip-home.svg" width="54" height="54" alt="">
+          <h3>I want my own server</h3>
+          <p>Use a computer that stays on at home, and install the current early Linux release.</p>
+          <a class="btn" href="#install-now">Linux setup guide</a>
+        </article>
+        <article class="setup-choice">
+          <img class="choice-app" src="/img/bippic-192.png" width="54" height="54" alt="">
+          <h3>My family has a server</h3>
+          <p>Ask your family’s server owner for a private invitation. No new server needed.</p>
+          <a class="btn secondary" href="#connect-devices">Connect my device</a>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="section alt" aria-labelledby="how-title">
+  <section class="section" id="install-now" aria-labelledby="install-title">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">How it works</span>
-        <h2 id="how-title">From a spare computer to a family server</h2>
+      <div class="section-head"><h2 id="install-title">Install Bip Home today</h2><p class="lead">Available early Linux release · use a dedicated computer and keep backups.</p></div>
+      <div class="setup-platforms">
+        <div class="platform-card"><strong>Linux computer</strong><p>Ubuntu 22.04+ or Debian 12+, 64-bit. 8 GB RAM recommended for both apps; at least 50 GB free plus space for your media.</p><span class="setup-status available">Early release available</span></div>
+        <div class="platform-card"><strong>Windows computer</strong><p>Native Windows setup is planned. No Windows installer is available. Use a supported Linux computer for now.</p><span class="setup-status planned">Not available yet</span></div>
+        <div class="platform-card"><strong>Bip box</strong><p>Prepare a compatible Raspberry Pi 5 or mini-PC yourself with the existing box guide.</p><a href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">DIY box guide</a></div>
       </div>
-      <ol class="how">
-        <li>
-          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
-          <h3>Install</h3>
-          <p>Run one command on a computer that stays on, or prepare a Bip box. It installs what's missing.</p>
-        </li>
-        <li>
-          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18v2M18 14h2"/></svg></span>
-          <h3>Scan the QR code</h3>
-          <p>On your home Wi-Fi, scan the code with your phone and answer four questions, with big buttons.</p>
-        </li>
-        <li>
-          <span class="how-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg></span>
-          <h3>Invite the family</h3>
-          <p>"Invite someone" on the admin page makes an invite for each person to scan. Your data stays in your home.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="ways-title">
-    <div class="wrap">
-      <h2 id="ways-title">Two ways to start</h2>
-      <div class="cards">
-        <section class="card" aria-labelledby="way1">
-          <h3 id="way1">1. One command</h3>
-          <p>You have a computer that can stay on, with Ubuntu 22.04+ or Debian 12+ (an old PC, a laptop or a mini-PC).
-            Download and review the installer on that computer before running it:</p>
-          <pre><code>curl -fsSL -o install.sh https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh
+      <ol class="setup-steps">
+        <li><div class="step-copy"><h3>Download the apps</h3><p>On your Android phone, use the official download pages. Existing users should keep their installations and follow the signing-key update instructions.</p><div class="step-links"><a class="app-link" href="/play/"><img src="/img/bipplay-192.png" alt="" width="34" height="34">BipPlay</a><a class="app-link" href="/pic/"><img src="/img/bippic-192.png" alt="" width="34" height="34">BipPic</a></div></div><div class="step-example"><strong>Example</strong><p>A family with photos and videos installs both phone apps. A person who only watches videos can start with BipPlay alone.</p></div></li>
+        <li><div class="step-copy"><h3>Prepare your Linux computer</h3><p>Use a computer you own, connected to your home network, with room for your media. Back up important files first. If Bip Home or Immich is already installed, do not reinstall over it; review the <a href="https://github.com/bip-apps/bip-home#honest-limits">compatibility limits</a>. The current installer requires terminal access and an authorized administrator.</p><details class="setup-details"><summary>Show the current Linux installer instructions</summary><p>On the Linux computer, download the official installer, review it, then run it only if you trust it. This changes the computer and downloads dependencies. It can ask for your local administrator password.</p><pre><code>curl -fsSL -o install.sh https://raw.githubusercontent.com/bip-apps/bip-home/main/install.sh
 less install.sh
-bash install.sh --web</code></pre>
-          <p>It installs what's missing, then shows a QR code. Scan it with your phone, on your home Wi-Fi,
-            and finish there with big buttons.</p>
-          <div class="actions">
-            <a class="btn secondary" href="https://github.com/bip-apps/bip-home#readme">Read the full guide</a>
-          </div>
-        </section>
-        <section class="card" aria-labelledby="way2">
-          <h3 id="way2">2. The Bip box, no commands</h3>
-          <p>Turn a small <strong>Raspberry Pi 5</strong> (or a mini-PC) into a Bip box. Prepare its memory card on your
-            computer, copy two small files onto it, plug it into your internet router, and finish in your browser
-            at <code>http://bip.local:8090</code>.</p>
-          <p>The guide has a shopping list and every step.</p>
-          <div class="actions">
-            <a class="btn" href="https://github.com/bip-apps/bip-home/blob/main/docs/box.md">The Bip box guide</a>
-          </div>
-        </section>
-      </div>
-      <p>Already running a home server or Immich? <strong>Do not reinstall over it.</strong> Back up your data first and check the <a href="https://github.com/bip-apps/bip-home#honest-limits">current compatibility limits</a>. The installer makes system changes and may request administrator privileges.</p>
-    </div>
-  </section>
-
-  <section class="section alt" aria-labelledby="need-title">
-    <div class="wrap narrow">
-      <h2 id="need-title">What you need</h2>
-      <ul class="checks">
-        <li>A computer that stays on: BipPlay needs 4 GB of memory (8 GB is better); BipPic, or both apps, need 8 GB.</li>
-        <li>Disk space: 50 GB for BipPlay; for BipPic, room for all your photos and videos, and a bit more.</li>
-        <li>Your normal home internet. <strong>Nothing is opened on your router.</strong></li>
-        <li>About an hour, mostly waiting.</li>
-      </ul>
-
-      <h2 id="questions-title" class="space-top">The four questions</h2>
-      <ol class="steps">
-        <li><strong>Your email.</strong> It becomes your admin account, on your server. It is never sent anywhere.</li>
-        <li><strong>Your time zone.</strong> For bedtime, night downloads and photo dates.</li>
-        <li><strong>Which apps:</strong> BipPlay, BipPic, or both.</li>
-        <li><strong>How your phones reach the server:</strong> only on your home Wi-Fi, from anywhere with Tailscale
-          (a private network for authorized devices), or with your own optional web address. Choose Home Wi-Fi if you only want to start at home; there is no domain requirement.</li>
+bash install.sh --web</code></pre><p class="small muted">Read the <a href="https://github.com/bip-apps/bip-home#readme">current release documentation</a> and <a href="https://github.com/bip-apps/bip-home/blob/main/SECURITY.md">security information</a> before running. This is the existing installer, not the newer graphical pilot.</p></details></div><div class="step-example computer-example"><div class="computer-screen"><div class="screen-top"><i></i><i></i><i></i></div><div class="terminal-example"><span>Computer ready</span><strong>Run the reviewed installer</strong><small>Approve locally on your computer</small></div></div><span class="example-label">Illustration · Linux computer</span></div></li>
+        <li><div class="step-copy"><h3>Open the local setup page</h3><p>The installer displays a private setup link or QR code. Open that link on the same computer if possible. Set the administrator password, enter your email and time zone, and choose BipPlay, BipPic or both.</p><p class="small muted">The existing admin page uses HTTP on the home network. Do not expose it to the internet, share the setup code, or use public/guest Wi-Fi. Prefer the computer itself or a trusted encrypted connection. Do not reuse a sensitive password for the local admin page. Never enter credentials on this public guide.</p></div><div class="step-example"><div class="mini-ui"><div class="mini-head">Choose your apps</div><div class="mini-option"><img src="/img/bipplay-192.png" width="32" height="32" alt="">BipPlay <span>✓</span></div><div class="mini-option"><img src="/img/bippic-192.png" width="32" height="32" alt="">BipPic <span>✓</span></div><div class="mini-action">Continue</div></div><span class="example-label">Example · not a live installer</span></div></li>
+        <li><div class="step-copy"><h3>Choose home Wi-Fi</h3><p>Start with local access. Your phone, TV and computer use the same home network. You do not need a domain, a cloud account or port forwarding. Remote access can be configured later.</p><div class="route-options"><div class="route-selected"><strong>Home Wi-Fi</strong><small>Start here · no domain</small></div><div><strong>Tailscale</strong><small>Optional private remote access</small></div><div><strong>Your domain</strong><small>Optional advanced setup</small></div></div></div><div class="step-example"><strong>Example</strong><p>At home, a family watches on TV and backs up photos on the same Wi-Fi. For away-from-home access, they may configure Tailscale on their compatible devices later.</p></div></li>
+        <li><div class="step-copy"><h3>Review, install and verify</h3><p>Review your choices and press Install. Downloads and setup can take time. Check that selected services are healthy before connecting your devices; if something fails, read the details instead of repeatedly reinstalling.</p><p><a href="https://github.com/bip-apps/bip-home/blob/main/docs/first-try.md">First installation checklist</a></p></div><div class="step-example"><div class="mini-ui"><div class="mini-head">Installation checklist</div><div class="mini-status">1. Prepare dependencies</div><div class="mini-status">2. Start services</div><div class="mini-status">3. Verify health</div><div class="mini-action muted-action">Wait for confirmation</div></div><span class="example-label">Example · not a live status</span></div></li>
       </ol>
-
-      <h2 id="network-title" class="space-top">Start at home. Add remote access when you need it.</h2>
-      <div class="cards">
-        <section class="card"><h3>Home Wi-Fi</h3><p>No domain or external account required. Use the installer’s pairing QR code with the current apps, which verify the server certificate. BipPic home-only mode currently uses password sign-in; passkeys and family invites require Tailscale or a domain.</p></section>
-        <section class="card"><h3>Private remote access</h3><p>Choose Tailscale if you want access away from home. It must be set up on your authorized devices. A personal domain is optional, not required.</p></section>
-      </div>
-      <p class="muted">The existing administration page is local-network HTTP. Use only a trusted home network, do not publish the administration port, and never reuse a sensitive password there.</p>
-      <h2 id="after-title" class="space-top">After that</h2>
-      <ul class="checks">
-        <li>An <strong>admin page</strong> on your home Wi-Fi: status, "Invite someone", "Connect a device", backups and updates.</li>
-        <li><strong>Nightly backups</strong> of settings and databases. Original photos need a separate backup; see the <a href="https://github.com/bip-apps/bip-home#backups">backup guide</a>.</li>
-        <li><strong>Automatic updates</strong> every Sunday night, after a backup, with health checks and application rollback. Database upgrades can need manual recovery; keep a separate backup. You can turn automatic updates off on the admin page.</li>
-        <li><strong>Back up at a friend's.</strong> Two households with Bip boxes keep an encrypted copy of each other's photos.
-          Your friend can't look at them, and can't delete your history.
-          <a href="https://github.com/bip-apps/bip-home/blob/main/docs/buddy.md">How it works, step by step</a>.</li>
-      </ul>
+      <p class="note"><strong>Release limitation:</strong> BipPlay's original setup has been tested end to end. BipPic's combined clean-machine setup and the newer phone-led flow still need end-to-end validation. This guide is not a guarantee of successful installation on every machine.</p>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="first-title">
+  <section class="section alt" id="connect-devices" aria-labelledby="connect-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="connect-title">Connect your devices and family</h2><p>Once your server is healthy, use its own admin page to create private, expiring invitations.</p></div>
+      <div class="setup-choices connect-choices">
+        <article class="setup-choice"><span class="device-shape tablet-shape" aria-hidden="true"></span><h3>Connect your phone</h3><p>Open the server’s Connect a device or pairing screen. Scan its private QR code in the appropriate app or use its manual address and code. Verify the certificate using the trusted invite; never accept an unexpected server identity. For BipPic on home Wi-Fi, password sign-in is used in the current release; passkeys and family invites require Tailscale or a domain.</p><a href="/pic/">BipPic guide</a></article>
+        <article class="setup-choice"><span class="device-shape tv-shape" aria-hidden="true"></span><h3>Connect a TV</h3><p>Install the correct TV app first. For BipPlay, select Join my family or Home server, then enter the server address and the fresh code shown by the owner. Keep the TV on the same network.</p><a href="/tv/">TV installation guide</a></article>
+        <article class="setup-choice"><img class="choice-app" src="/img/bip-home.svg" width="54" height="54" alt=""><h3>Invite family or friends</h3><p>Create an invite from the server and share it privately with the intended person. Available options depend on the app and access mode; do not give guests the administrator password.</p><a href="https://github.com/bip-apps/bip-home/blob/main/docs/web.md">Current invite and access guide</a></article>
+      </div>
+      <aside class="setup-security"><strong>Keep your circle private.</strong> The public download links on this website are for everyone, not private family invitations. Each household connects to its own trusted server. Broader per-circle sharing controls and automatic discovery are part of the Bip Connect development work, not a promise in the current release.</aside>
+    </div>
+  </section>
+
+  <section class="section" id="phone-setup" aria-labelledby="preview-title">
+    <div class="wrap">
+      <div class="section-head"><span class="setup-status planned">Development preview · not released</span><h2 id="preview-title">The new phone-led setup</h2><p class="lead">The aim is to let you use BipPlay or BipPic to create your own server, while your computer stays in control of administrator permissions.</p></div>
+      <div class="preview-grid">
+        <div class="preview-phone" aria-label="Illustration of the development workflow">
+          <div class="preview-phone-top"><span>Bip Connect</span><span>Setup</span></div>
+          <h3>Create my Bip Home</h3>
+          <div class="preview-tile"><img src="/img/bip-home.svg" width="38" height="38" alt=""><div><strong>Prepare computer</strong><small>One-time local approval</small></div></div>
+          <div class="preview-tile"><span class="code-symbol" aria-hidden="true">▦</span><div><strong>Scan setup code</strong><small>Private, short-lived code</small></div></div>
+          <div class="preview-tile"><img src="/img/bipplay-192.png" width="38" height="38" alt=""><div><strong>Choose apps</strong><small>Install and check health</small></div></div>
+          <div class="mini-action">Finish in secure setup page</div>
+          <span class="example-label">Illustration · development preview</span>
+        </div>
+        <ol class="preview-timeline">
+          <li><h3>Prepare once on the computer</h3><p>Open the Linux Bip Home Setup Assistant, select <strong>On my phone</strong> and authorize preparation on the computer. An existing SSH login is required in the pilot. A Windows Setup Assistant is planned.</p></li>
+          <li><h3>Open BipPlay or BipPic</h3><p>In the development app, choose <strong>Set up a new Bip Home</strong> and scan the code shown by your own computer. No separate Bip Connect app is needed.</p></li>
+          <li><h3>Confirm identity and connect</h3><p>Check the code came from your computer and enter the existing SSH login only inside the app. The pilot checks the server’s SSH key and opens a local browser page through an encrypted SSH connection. Administrator approval stays on the computer.</p></li>
+          <li><h3>Choose apps and install</h3><p>Choose local access, review the plan and install. Keep the connection open until verification completes; then pair personal phones and TVs.</p></li>
+        </ol>
+      </div>
+      <div class="setup-security"><strong>What is ready?</strong> The graphical Linux package, SSH-based phone connection and setup checks have been developed and tested in isolation. A real clean-machine installation, automatic discovery, device pairing and signed public release still need verification. Windows support is not implemented. No public preview download is linked here.</div>
+      <p><a href="https://github.com/bip-apps/bip-home/pull/1">Follow the installer development</a></p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="faq-title">
     <div class="wrap narrow">
-      <h2 id="first-title">Trying it for the first time?</h2>
-      <p>The <a href="https://github.com/bip-apps/bip-home/blob/main/docs/first-try.md">first-try guide</a> walks one person through
-        the whole setup, with a checklist for a helper who watches.</p>
-
-      <h2 id="connect-title" class="space-top">What comes next: Bip Connect</h2>
-      <p>We are developing a common connection experience inside BipPlay and BipPic: finding your own Bip Home on your local network, reconnecting securely through authorized remote access, and managing custom circles with explicit sharing permissions. These improvements are in development; automatic discovery and custom-circle management are not promised by the current stable downloads.</p>
-      <p>The publicly distributed apps are designed for your own home environment, not a developer’s personal server.</p>
-      <h2 id="privacy-title" class="space-top">Your privacy</h2>
-      <p>Everything runs on your own computer. bip-home has no telemetry, no accounts and no analytics.
-        What it connects to is listed in the <a href="https://github.com/bip-apps/bip-home#privacy">Privacy section</a>.</p>
-
-      <h2 id="links-title" class="space-top">Links</h2>
+      <h2 id="faq-title">Questions before getting started</h2>
+      <div class="setup-faq">
+        <details><summary>Do I need a domain or a VPN?</summary><p>No. Home Wi-Fi is the simplest starting point. Remote access is optional. On supported devices Tailscale can provide a private remote connection; a domain is a separate advanced option.</p></details>
+        <details><summary>Can my phone install Bip Home without touching the computer?</summary><p>Not on an unprepared computer. The owner must first authorize a trusted setup connection. The new phone-led assistant is intended to make subsequent installation easy, without sending a sudo password to the phone.</p></details>
+        <details><summary>My TV cannot connect. What should I check?</summary><p>Check the TV and server are on the same network, not a guest network that isolates devices. Verify the server address, service port, and invite expiry. If a VPN routes the connection away from the LAN, review its local-network access settings. Never bypass certificate warnings or open router ports just to make pairing work.</p></details>
+        <details><summary>How do I update the apps?</summary><p>Use the official BipPlay or BipPic download page and read their signing-key transition notices. A new version using a different signing key cannot update the old app in place. Back up data before making changes.</p></details>
+        <details><summary>Can friends see all of my family photos?</summary><p>Only share with the intended people through app/server permissions. The current release has app-specific invites and sharing controls. Finer circle-based policies are planned; do not assume a feature is available until documented for your release.</p></details>
+      </div>
+      <h2 class="space-top">Manage your home after setup</h2>
+      <p>See status, backups, updates, and invitations in your own server’s admin page. Nightly backups cover settings and databases; original photos need a separate backup. Automatic updates include service health checks and application rollback, but database upgrades can require manual recovery. Keep independent backups; you are responsible for your computer and data.</p>
       <ul>
-        <li><a href="https://github.com/bip-apps/bip-home">bip-home on GitHub</a> (the code)</li>
-        <li><a data-dl="bip-home:release" href="https://github.com/bip-apps/bip-home/releases/tag/v0.6.0">Release notes for this version</a></li>
-        <li><a href="https://github.com/bip-apps/bip-home/blob/main/LEGAL.md">Legal notice</a> ·
-          <a href="https://github.com/bip-apps/bip-home#privacy">Privacy</a> ·
-          <a href="https://github.com/bip-apps/bip-home/blob/main/SECURITY.md">Security</a> ·
-          <a href="https://github.com/bip-apps/bip-home/blob/main/LICENSE">License (MIT)</a></li>
+        <li><a href="https://github.com/bip-apps/bip-home/blob/main/docs/web.md">Admin page guide</a> · <a href="https://github.com/bip-apps/bip-home/blob/main/docs/buddy.md">Back up at a friend’s</a></li>
+        <li><a data-dl="bip-home:release" href="https://github.com/bip-apps/bip-home/releases/tag/v0.6.0">Release notes</a> · <a href="https://github.com/bip-apps/bip-home">Source code</a></li>
+        <li><a href="https://github.com/bip-apps/bip-home/blob/main/LEGAL.md">Legal</a> · <a href="https://github.com/bip-apps/bip-home#privacy">Privacy</a> · <a href="https://github.com/bip-apps/bip-home/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/bip-apps/bip-home/blob/main/LICENSE">MIT license</a></li>
         <li><a href="https://github.com/bip-apps/bip-home/issues">Questions and problems</a></li>
       </ul>
-      <p class="muted">bip-home installs Immich and other programs from their official sources, each under its own license.
-        It is not affiliated with their makers.</p>
+      <p class="small muted">Bip Home installs Immich and other programs from their official sources, each under its own license. No affiliation with their makers. This public website does not install software on your computer or receive passwords, codes, or server information.</p>
     </div>
   </section>
 </main>
