@@ -132,14 +132,39 @@ bash install.sh --web</code></pre><p class="small muted">Read the <a href="https
           <span class="example-label">Illustration · development preview</span>
         </div>
         <ol class="preview-timeline">
-          <li><h3>Prepare once on the computer</h3><p>Open the Linux Bip Home Setup Assistant, select <strong>On my phone</strong> and authorize preparation on the computer. The new home Wi-Fi pilot does not require SSH. If Wi-Fi pairing is unavailable, finish on the computer. Windows setup is planned.</p></li>
+          <li><h3>Prepare once on the computer</h3><p>Open the Linux Bip Home Setup Assistant, select <strong>On my phone</strong> and authorize preparation on the computer. No monitor? Use the <a href="#headless-setup">headless setup</a> in your trusted terminal. Home Wi-Fi pairing itself does not require SSH. Windows setup is planned.</p></li>
           <li><h3>Open BipPlay or BipPic</h3><p>On the same home Wi-Fi, open the matching development app, choose <strong>Set up a new Bip Home</strong> and scan the code shown by your own computer. No separate Bip Connect app is needed.</p></li>
           <li><h3>Confirm identity and connect</h3><p>Confirm the code came directly from your computer. The app verifies the temporary certificate from the QR code and opens a local browser page through an encrypted connection. No server password is entered on your phone. Administrator approval stays on the computer.</p></li>
           <li><h3>Choose apps and install</h3><p>Choose local access, review the plan and install. Keep the computer setup window and phone connection open until verification completes; then pair personal phones and TVs. The scan code expires after ten minutes.</p></li>
         </ol>
       </div>
-      <div class="setup-security"><strong>What is ready?</strong> The graphical Linux installer and new QR-based direct home Wi-Fi transport have passed isolated fixture tests; app builds and real clean-machine installation still require verification. Automatic discovery, remote setup and signed public release remain pending. The advanced existing SSH option is retained. Windows support is not implemented. No public preview download is linked here.</div>
+      <div class="setup-security"><strong>What is ready?</strong> The graphical and terminal-only Linux installers and QR-based direct home Wi-Fi transport have passed isolated fixture tests. Matching development Android builds passed; the updated guidance and real clean-machine installation still require verification. Automatic discovery, remote setup and signed public release remain pending. The advanced existing SSH option is retained. Windows support is not implemented. No public preview download is linked here.</div>
       <p><a href="https://github.com/bip-apps/bip-home/pull/1">Follow the installer development</a></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="headless-setup" aria-labelledby="headless-title">
+    <div class="wrap">
+      <div class="section-head"><span class="setup-status planned">Development preview · not released</span><h2 id="headless-title">No monitor? No problem.</h2><p class="lead">Use an existing Linux server from its trusted terminal, or plan for a ready-to-use Bip Home Box.</p></div>
+      <div class="setup-choices">
+        <article class="setup-choice">
+          <img class="choice-app" src="/img/bip-home.svg" width="54" height="54" alt="">
+          <h3>Existing Linux server</h3>
+          <p>Install the verified matching Bip Home setup package from your existing administrator terminal (no desktop required). Run <code>bip-home-headless --check</code>, then <code>bip-home-headless</code> as your normal administrator user. Approve the operating system prompt.</p>
+        </article>
+        <article class="setup-choice">
+          <span class="code-symbol" aria-hidden="true">▦</span>
+          <h3>Finish from your phone</h3>
+          <p>Keep the trusted terminal open. In BipPlay or BipPic, choose Set up a new Bip Home, then scan the private QR code or paste it on the same phone. Pairing verifies the server identity and expires automatically. Continue the installation on the phone.</p>
+        </article>
+        <article class="setup-choice">
+          <span class="device-shape tablet-shape" aria-hidden="true"></span>
+          <h3>Ready-to-use Bip Home Box</h3>
+          <p>Planned: plug in Ethernet and power, discover your preinstalled box, then claim it with its own private ownership QR code. A blank computer still requires a trusted boot image or preinstallation. The zero-touch image is not available yet.</p>
+        </article>
+      </div>
+      <aside class="setup-security"><strong>Stay in control.</strong> The existing trusted administrator account authorizes setup once. The app does not ask for a server sudo password. No router port opening, public install endpoint or universal device password. The headless installer does not replace existing installations.</aside>
+      <p><a href="https://github.com/bip-apps/bip-home/blob/develop/connect-core-home/docs/headless-installer.md">Read the development headless guide</a></p>
     </div>
   </section>
 
